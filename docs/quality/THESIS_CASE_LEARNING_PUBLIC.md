@@ -28,3 +28,19 @@ This document records reusable quality patterns from private thesis-review work.
 - `docs/quality/TURNITIN_REPORT_QA_V0_8.md`
 
 Tests must use synthetic fixtures or otherwise authorized, non-identifying material. Do not copy private thesis passages into public fixtures or training datasets.
+
+
+## Additional sanitized document-layout lessons — 2026-11-29
+
+A later multi-revision internship-report task exposed recurring defects that should be treated as regression classes, not as a new universal design template. No student identity, institution identifier, client source image, original manuscript text or private artifact hash is reproduced here.
+
+1. **Template fidelity is structural.** Preserve the provided section order and source-specific conventions. Do not replace a detailed supplied organization chart with a generic chain or summary. Reconstruct all visible nodes and connector topology; label obscured items unknown.
+2. **A paragraph's center alignment is not proof of visual centering.** Inherited first-line indents, table-cell widths, grid offsets and tabs can shift a centered chart or image.
+3. **Inspect each OOXML section.** Unintended landscape sections can make only selected pages wider. Page-number footer linkage and Roman/Arabic numbering may reset after section changes.
+4. **Front matter is a continuous composition.** A stray author-name page, orphan signature block, unbalanced approval columns, inconsistent heading weight or misaligned signature row is a document defect even when text is correct.
+5. **Tables need semantic and geometric QA.** Number columns must fit the longest expected identifier; long descriptions should not be fully justified in narrow cells when words stretch; split tables need intentional repeated headers and row behavior.
+6. **List-of-figures, list-of-tables and TOC are derived data.** Rebuild and compare every page reference against the final rendered PDF after every pagination mutation.
+7. **Source transcription needs item-level verification.** A single incorrect journal activity is a content integrity defect even if the table looks polished. Compare each transcribed entry against the original image, retain status labels and do not infer missing activity.
+8. **A complete screenshot cycle is mandatory.** Render all pages, use contact sheets for whole-document navigation, inspect changed pages and neighbors at full resolution, re-render after each fix and run a before/after pixel diff. Do not declare unaffected pages identical without full comparison.
+
+See `docs/quality/DOCUMENT_FIDELITY_AND_VISUAL_QA_STANDARD_V1.md` for the reusable procedure. These lessons do not change the research-phase ledger or imply institutional acceptance.
