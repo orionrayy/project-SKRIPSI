@@ -17,3 +17,14 @@ Use this matrix for every thesis project. Record the exact artifact and result f
 | Final accountability | Student can explain decisions, data, method and conclusions | Defense rehearsal and signed final decision | Student + supervisor |
 
 Similarity percentages and AI detector scores are not quality gates. Similarity tools can help locate matching text; they do not establish plagiarism by themselves. Never promise a target score or evade detection. Human review and institutional rules govern disclosure and acceptance.
+
+
+## Paginated document acceptance clarification — 2026-11-29
+
+The existing "Document compliance" row must not be treated as a single visual pass. For paginated DOCX/PDF deliverables, record four separate results:
+1. **Content integrity:** requirement/rubric coverage, correct transcription, evidence and citation traceability, unknowns and conflicts.
+2. **Layout integrity:** OOXML section geometry, margins, styles, inherited indents, page fields, pagination, table semantics and figure/caption mapping.
+3. **Visual composition:** full-document contact sheets, full-resolution screenshots of modified pages and neighbors, before/after diff, symmetry, whitespace, alignment and type hierarchy.
+4. **Reader usability/accessibility:** navigation tasks when performed, semantic table headers and meaningful image alternative text.
+
+A file-open/preflight result or automated geometry score is not human visual approval. Re-render and repeat affected-page and cross-page QA after every meaningful layout mutation. Unrun checks remain `NOT_RUN`.

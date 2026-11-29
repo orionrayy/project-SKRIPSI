@@ -67,3 +67,8 @@ The generic quality lessons from private case review are documented without sour
 Platform v0.8.0 regression suite: **200/200 PASS**; JSON Schemas: **29/29 PASS** (Draft 2020-12); compileall, phase-ledger validator and CLI smoke tests: PASS in the recorded local release validation. GitHub Actions and native Windows runner remain separate checks; do not claim CI passed until an actual workflow run reports success.
 
 See `CHANGELOG.md` and `ORCHESTRATION_MEMORY.md` for provenance and dated checkpoints. The canonical phase ledger is never to be changed to simulate human acceptance.
+
+
+## Document fidelity and visual QA
+
+All paginated outputs must follow the source-first standard in [Document Fidelity & Multi-Step Visual QA](docs/quality/DOCUMENT_FIDELITY_AND_VISUAL_QA_STANDARD_V1.md). Rendered DOCX/PDF verification is a separate acceptance gate from academic correctness. Do not claim visual acceptance without full-page contact sheets, full-resolution review of changed pages and neighbors, page-map reconciliation and exact-build evidence.

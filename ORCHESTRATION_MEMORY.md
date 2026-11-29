@@ -1,5 +1,19 @@
 # ORCHESTRATION_MEMORY — Public Canonical Project Memory
 
+## Document fidelity and visual QA checkpoint — 2026-11-29
+
+A reusable source-first document-quality standard is being introduced through the review branch `docs/document-fidelity-visual-qa-20261129`. It is an additive engineering rule; it does not modify P0–P9 research authorization or phase acceptance.
+
+- Canonical new procedure: `docs/quality/DOCUMENT_FIDELITY_AND_VISUAL_QA_STANDARD_V1.md`.
+- The procedure separates content integrity, layout integrity, visual composition and reader usability.
+- The source template, rubric and latest editable source take precedence over generic formatting defaults.
+- Every relevant document task must inspect OOXML section geometry and inherited styles, render the complete document, review all-page contact sheets, inspect changed pages and neighboring pages at full resolution, synchronize TOC/figure/table references against final PDF pages, and repeat the render/diff cycle after every meaningful edit.
+- Org charts/workflows must preserve source-visible nodes, labels and connectors; unknown material stays unknown.
+- Any delivery claim must be tied to the exact DOCX/PDF build and its hashes, page geometry, renderer and preflight result. Automated PASS is not aesthetic acceptance or institutional signoff.
+- Sanitized regression lessons are added to `docs/quality/THESIS_CASE_LEARNING_PUBLIC.md`; no client identity or private artifact is published.
+- PRs #1 (document layout audit) and #4 (visual composition/reader-task QA) remain open candidates on their feature branches. Do not describe either tool as merged into main or fully released.
+
+
 **Memory version:** 1.4.0  
 **Project:** `orionrayy/project-SKRIPSI`  
 **Updated:** 2026-11-10 (Asia/Jakarta)  
